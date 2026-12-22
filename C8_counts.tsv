@@ -1,0 +1,13 @@
+Level	Regulation	Region	DEGs	Total
+L1	Downregulated	C8 inversion	38	346
+L1	Downregulated	Remaining genome	928	7568
+L1	Upregulated	C8 inversion	14	346
+L1	Upregulated	Remaining genome	245	7568
+L2	Downregulated	C8 inversion	44	346
+L2	Downregulated	Remaining genome	1099	7568
+L2	Upregulated	C8 inversion	16	346
+L2	Upregulated	Remaining genome	294	7568
+L3	Downregulated	C8 inversion	30	346
+L3	Downregulated	Remaining genome	798	7568
+L3	Upregulated	C8 inversion	12	346
+L3	Upregulated	Remaining genome	193	7568
